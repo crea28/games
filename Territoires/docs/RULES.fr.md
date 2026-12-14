@@ -1,6 +1,8 @@
 # Territoires — Règles du jeu
 
-Jeu de plateau en ligne, de 2 à 4 joueurs, au tour par tour, sur un seul écran (les joueurs se passent la souris). Chaque couleur peut être jouée par un humain ou par l'ordinateur.
+[English](RULES.md) · **Français** · [Retour au README](../README.fr.md)
+
+Jeu de plateau, de 2 à 4 joueurs, au tour par tour, sur un seul écran (les joueurs se passent la souris). Chaque couleur peut être jouée par un humain ou par l'ordinateur.
 
 > Version du prototype : les valeurs entre parenthèses sont les réglages actuels. Elles sont modifiables dans le jeu (objet `CONFIG`).
 
